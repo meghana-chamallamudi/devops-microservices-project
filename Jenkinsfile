@@ -5,7 +5,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/YOUR_USERNAME/devops-microservices-project.git'
+                git 'https://github.com/meghana-chamallamudi/devops-microservices-project.git'
             }
         }
 
